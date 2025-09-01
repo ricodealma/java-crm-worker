@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: notification-worker
+server:
+  port: 8082
+
+
+aws:
+  region: ${AWS_REGION:us-east-1}
+
+  sqs:
+    queue-url: ${AWS_SQS_QUEUE_URL:https://sqs.us-east-1.amazonaws.com/075987514165/crm-sqs.fifo}
+    max-number-of-messages: ${AWS_SQS_MAX_MESSAGES:10}
+
+sign:
+  api:
+    base-url: ${SIGN_API_BASE_URL:http://localhost:5051}
+    token: ${SIGN_API_TOKEN:9f3c5a8d3b6e4f1ab2d3e7c9a1f0b3d4c5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0}
